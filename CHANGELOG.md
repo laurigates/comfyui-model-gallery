@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.28](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.27...comfyui-model-gallery-v0.1.28) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.1 ([#98](https://github.com/laurigates/comfyui-model-gallery/issues/98)) ([26d99f8](https://github.com/laurigates/comfyui-model-gallery/commit/26d99f8b5835694a605e149a0398772790eb0544))
+
+
+### Miscellaneous
+
+* **deps:** update dependency virtualenv to v21.14.13 [security] ([#97](https://github.com/laurigates/comfyui-model-gallery/issues/97)) ([128a2f1](https://github.com/laurigates/comfyui-model-gallery/commit/128a2f11b0c7c13642888e3b3fca94b37290af02))
+
 ## [0.1.27](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.26...comfyui-model-gallery-v0.1.27) (2026-11-26)
 
 
