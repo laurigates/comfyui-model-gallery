@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.29](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.28...comfyui-model-gallery-v0.1.29) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** lock file maintenance ([#100](https://github.com/laurigates/comfyui-model-gallery/issues/100)) ([8a135dd](https://github.com/laurigates/comfyui-model-gallery/commit/8a135ddceadcf13d1b481ce78d812378d45942f6))
+
 ## [0.1.28](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.27...comfyui-model-gallery-v0.1.28) (2026-11-30)
 
 
