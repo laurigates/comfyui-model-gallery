@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.30](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.29...comfyui-model-gallery-v0.1.30) (2026-12-09)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#104](https://github.com/laurigates/comfyui-model-gallery/issues/104)) ([52baecd](https://github.com/laurigates/comfyui-model-gallery/commit/52baecd209a6a0462df32035e8df4f6c0e8fae78))
+
 ## [0.1.29](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.28...comfyui-model-gallery-v0.1.29) (2026-12-05)
 
 
