@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.31](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.30...comfyui-model-gallery-v0.1.31) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.2 ([#103](https://github.com/laurigates/comfyui-model-gallery/issues/103)) ([88394c7](https://github.com/laurigates/comfyui-model-gallery/commit/88394c78ad5b20ce2f2a7f32daf3b8d540cb9c7c))
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#107](https://github.com/laurigates/comfyui-model-gallery/issues/107)) ([e5947cc](https://github.com/laurigates/comfyui-model-gallery/commit/e5947ccb65f6c99f848133df3eb62b09fcb7289d))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#102](https://github.com/laurigates/comfyui-model-gallery/issues/102)) ([4008694](https://github.com/laurigates/comfyui-model-gallery/commit/40086940f80e433c27e37c98b6a216de08549e50))
+
 ## [0.1.30](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.29...comfyui-model-gallery-v0.1.30) (2026-12-09)
 
 
