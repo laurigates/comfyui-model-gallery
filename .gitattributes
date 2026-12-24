@@ -11,3 +11,8 @@ package-lock.json linguist-generated=true
 # collapse/exclude in GitHub diffs+stats, suppress the noisy minified textual diff,
 # and keep current-branch copy on merge (the bundle is regenerated, never hand-merged).
 web/dist/** linguist-generated=true -diff -merge
+
+# Generated: collapsed in diffs, left out of language stats.
+.release-please-manifest.json linguist-generated
+CHANGELOG.md linguist-generated
+bun.lock linguist-generated
