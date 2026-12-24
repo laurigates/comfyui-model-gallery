@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.33](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.32...comfyui-model-gallery-v0.1.33) (2026-12-24)
+
+
+### Documentation
+
+* **claude:** list every workflow in the file-layout table ([1956ab0](https://github.com/laurigates/comfyui-model-gallery/commit/1956ab0c81b4c07899889d7c6c6a1c4b64275ea1)), refs [#95](https://github.com/laurigates/comfyui-model-gallery/issues/95)
+
+
+### Miscellaneous
+
+* **deps:** update all non-major dependencies ([#88](https://github.com/laurigates/comfyui-model-gallery/issues/88)) ([b4a5013](https://github.com/laurigates/comfyui-model-gallery/commit/b4a5013c8bfffa794c9f85b15c786b630b003e33))
+
 ## [0.1.32](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.31...comfyui-model-gallery-v0.1.32) (2026-12-23)
 
 
