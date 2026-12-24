@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.32](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.31...comfyui-model-gallery-v0.1.32) (2026-12-23)
+
+
+### Miscellaneous
+
+* **deps:** update dependency filelock to v4.3.0 [security] ([#110](https://github.com/laurigates/comfyui-model-gallery/issues/110)) ([5739fd1](https://github.com/laurigates/comfyui-model-gallery/commit/5739fd1538802b249dc49a0f5d616bbb44aafbc0))
+
 ## [0.1.31](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.30...comfyui-model-gallery-v0.1.31) (2026-12-18)
 
 
