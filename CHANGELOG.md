@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.34](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.33...comfyui-model-gallery-v0.1.34) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.66.0 ([#111](https://github.com/laurigates/comfyui-model-gallery/issues/111)) ([5a03820](https://github.com/laurigates/comfyui-model-gallery/commit/5a038208e18e1a81bf913bd9cfac3b08bd031441))
+
 ## [0.1.33](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.32...comfyui-model-gallery-v0.1.33) (2026-12-24)
 
 
