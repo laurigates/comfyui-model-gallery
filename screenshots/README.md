@@ -19,7 +19,7 @@ are ~30s. The PNG lands at `docs/picker.png`.
 
 ## How it works
 
-1. `Dockerfile` builds on the official Playwright image (Node 22 + Chromium
+1. `Dockerfile` builds on the official Playwright image (Node + Chromium
    pre-installed), clones a pinned ComfyUI release, and installs CPU-only
    torch + ComfyUI's requirements.
 2. `seed_models.py` runs at build time to drop **placeholder** model files
@@ -53,8 +53,7 @@ are ~30s. The PNG lands at `docs/picker.png`.
   rendered by the frontend bundle that ships with this release; `v0.22.0`
   ships `comfyui-frontend-package==1.43.18`, clearing the pack's `>=1.40`
   floor (the `widget.onPointerDown` hook).
-- **Playwright version** — pinned in BOTH `Dockerfile` (`FROM
-  mcr.microsoft.com/playwright:v1.49.1-noble`) and `package.json`. Keep them
+- **Playwright version** — pinned in BOTH `Dockerfile` (the `FROM mcr.microsoft.com/playwright` tag) and `package.json`. Keep them
   in lockstep: the base-image tag pins the Chromium revision (the largest
   source of cross-host font-rendering drift) and the npm dep is the driver
   API. Bump both together.

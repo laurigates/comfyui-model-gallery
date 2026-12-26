@@ -7,6 +7,7 @@
     "build": "bun build ./src/model-gallery.ts --target browser --format esm --banner '/* web/dist bundle built by bun from src/ in this repository (see package.json). Inlines @laurigates/comfy-modal-kit (MIT) - a first-party library by the same publisher, published to npm with provenance attestation: https://www.npmjs.com/package/@laurigates/comfy-modal-kit */' --outdir web/dist --external '/scripts/*' && rm -rf web/dist/data && cp -R web/data web/dist/data",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
     "test:watch": "vitest",
     "lint": "biome check",
     "knip": "knip"
@@ -17,6 +18,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.4.15",
     "@comfyorg/comfyui-frontend-types": "^1.60.0",
+    "@vitest/coverage-v8": "^4.1.12",
     "jsdom": "^30.0.1",
     "knip": "^5.0.0",
     "typescript": "^5.7.0",

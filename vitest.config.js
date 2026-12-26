@@ -6,6 +6,13 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   test: {
+    coverage: {
+      provider: "v8",
+      include: ["src/**/*.ts"],
+      reporter: ["text", "lcov"],
+      // Floors under the level when they were set; raise them as tests are added.
+      thresholds: { statements: 35, branches: 35, functions: 40, lines: 35 },
+    },
     include: ["tests/js/**/*.test.js"],
     environment: "node",
   },
