@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.35](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.34...comfyui-model-gallery-v0.1.35) (2026-12-26)
+
+
+### Miscellaneous
+
+* adopt the shared tooling standard ([#117](https://github.com/laurigates/comfyui-model-gallery/issues/117)) ([1b33a06](https://github.com/laurigates/comfyui-model-gallery/commit/1b33a06b71dc6427d4c7c1c111f04cbd447e16b5))
+
 ## [0.1.34](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.33...comfyui-model-gallery-v0.1.34) (2026-12-25)
 
 
