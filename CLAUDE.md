@@ -40,7 +40,7 @@ inlines the kit into the shipped bundle (formerly the vendored
 | `src/model-gallery.ts` | The extension entry — TypeScript source (port of the former `web/js/model-gallery.js`). Widget interception + modal + corpus/metadata annotation. Compiled to `web/dist/model-gallery.js`. |
 | `src/model-corpus.ts` | Pure corpus helpers (`compileCorpus`/`safeRegex`/`corpusKey`/`lookup`/`corpusFields`/`formatTooltip`). Filename → model info. Imported by the entry; bundled in. |
 | `src/comfyui-shims.d.ts` | Types the `/scripts/app.js` runtime import (see ADR-0001 type-seam notes). |
-| `web/dist/` | **Generated** — `bun build` output (`model-gallery.js` + copied `data/`). Git-ignored; force-shipped to the registry via `[tool.comfy] includes`. Do not edit by hand. |
+| `web/dist/` | **Generated** — `bun build` output (`model-gallery.js` + copied `data/`). Committed, and force-shipped to the registry via `[tool.comfy] includes`. Do not edit by hand. |
 | `web/data/models.json` | The model corpus: base-architecture families + notable models, matched by filename pattern. Data-only; edit to extend coverage. Copied into `web/dist/data/` at build. |
 | `pyproject.toml` | Comfy Registry metadata. `PublisherId` + `version` + `[tool.comfy] includes = ["web/dist"]`. |
 | `tsconfig.json` | TypeScript config — strict, `tsc --noEmit` type gate, `/scripts/app.js` paths shim. |
@@ -77,8 +77,8 @@ bun run build                # compile src/ -> web/dist/ (+ copy corpus)
 just check                   # lint + typecheck + build + knip + test — the local CI gate
 ```
 
-The served file is `web/dist/model-gallery.js` — `web/dist/` is git-ignored and
-generated. **After editing `src/*.ts` you must `bun run build`** before
+The served file is `web/dist/model-gallery.js` — `web/dist/` is generated
+and committed, and CI fails when it is stale. **After editing `src/*.ts` you must `bun run build`** before
 hard-refreshing the tab. No ComfyUI restart needed for frontend changes.
 Changes to `model_gallery.py` (backend) DO require a ComfyUI restart.
 
