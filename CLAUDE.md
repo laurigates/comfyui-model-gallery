@@ -40,14 +40,14 @@ inlines the kit into the shipped bundle (formerly the vendored
 | `src/model-gallery.ts` | The extension entry — TypeScript source (port of the former `web/js/model-gallery.js`). Widget interception + modal + corpus/metadata annotation. Compiled to `web/dist/model-gallery.js`. |
 | `src/model-corpus.ts` | Pure corpus helpers (`compileCorpus`/`safeRegex`/`corpusKey`/`lookup`/`corpusFields`/`formatTooltip`). Filename → model info. Imported by the entry; bundled in. |
 | `src/comfyui-shims.d.ts` | Types the `/scripts/app.js` runtime import (see ADR-0001 type-seam notes). |
-| `web/dist/` | **Generated** — `bun build` output (`model-gallery.js` + copied `data/`). Git-ignored; force-shipped to the registry via `[tool.comfy] includes`. Do not edit by hand. |
+| `web/dist/` | **Generated** — `bun build` output (`model-gallery.js` + copied `data/`). Committed, and force-shipped to the registry via `[tool.comfy] includes`. Do not edit by hand. |
 | `web/data/models.json` | The model corpus: base-architecture families + notable models, matched by filename pattern. Data-only; edit to extend coverage. Copied into `web/dist/data/` at build. |
 | `pyproject.toml` | Comfy Registry metadata. `PublisherId` + `version` + `[tool.comfy] includes = ["web/dist"]`. |
 | `tsconfig.json` | TypeScript config — strict, `tsc --noEmit` type gate, `/scripts/app.js` paths shim. |
 | `knip.json` | Dead-code / unused-dependency check config (entry: `src/model-gallery.ts`). |
 | `biome.json` | Biome (TS/JSON) linter + formatter config. |
 | `package.json` | Dev toolchain + the `@laurigates/comfy-modal-kit` runtime dep — `bun build`, `tsc`, Vitest, Biome, knip. |
-| `.github/workflows/` | `ci.yml` (ruff/biome/typecheck+build/pytest/vitest/knip/gitleaks), `publish.yml` (bun build then auto-publish on version bump), `release-please.yml`, `merge-method.yml` (posts the `merge-method` check and `merge:*` label via the shared reusable workflow), `issue-labels.yml` (labels issues and posts the weekly label audit), `registry-health.yml` (checks the declared version is Active in the Comfy Registry and keeps one tracking issue while it is not), `clear-autorelease-labels.yml` (manual: strips a stale `autorelease: pending` label from closed PRs), `opencode-review.yml` (automated PR review). |
+| `.github/workflows/` | `ci.yml` (ruff/biome/typecheck+build/pytest/vitest/knip/gitleaks), `publish.yml` (bun build then publish when a GitHub release is published), `release-please.yml`, `merge-method.yml` (posts the `merge-method` check and `merge:*` label via the shared reusable workflow), `issue-labels.yml` (labels issues and posts the weekly label audit), `registry-health.yml` (checks the declared version is Active in the Comfy Registry and keeps one tracking issue while it is not), `clear-autorelease-labels.yml` (manual: strips a stale `autorelease: pending` label from closed PRs), `opencode-review.yml` (automated PR review). |
 | `tests/` | pytest backend suite. `tests/js/` Vitest suite for the pure TS helpers (imports `src/*.ts`). |
 | `justfile` | `lint`, `format`, `typecheck`, `build`, `knip`, `test`, `check` recipes — the local CI gate. |
 
@@ -77,8 +77,8 @@ bun run build                # compile src/ -> web/dist/ (+ copy corpus)
 just check                   # lint + typecheck + build + knip + test — the local CI gate
 ```
 
-The served file is `web/dist/model-gallery.js` — `web/dist/` is git-ignored and
-generated. **After editing `src/*.ts` you must `bun run build`** before
+The served file is `web/dist/model-gallery.js` — `web/dist/` is generated
+and committed, and CI fails when it is stale. **After editing `src/*.ts` you must `bun run build`** before
 hard-refreshing the tab. No ComfyUI restart needed for frontend changes.
 Changes to `model_gallery.py` (backend) DO require a ComfyUI restart.
 
@@ -101,7 +101,8 @@ curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8188/extensions/comfyu
 
 ## Releases
 
-Bump `version` in `pyproject.toml` and push to `main` →
+Merge the release-please PR (it sets `version`) → the published GitHub
+release triggers `publish.yml` →
 `Comfy-Org/publish-node-action` publishes to the Comfy Registry. Requires
 the `REGISTRY_ACCESS_TOKEN` repo secret. Use conventional commits;
 release-please maintains `CHANGELOG.md` and the version bump PR.
