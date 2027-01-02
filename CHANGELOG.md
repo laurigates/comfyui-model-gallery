@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.36](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.35...comfyui-model-gallery-v0.1.36) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** pin dependencies ([#83](https://github.com/laurigates/comfyui-model-gallery/issues/83)) ([0d8afb0](https://github.com/laurigates/comfyui-model-gallery/commit/0d8afb03fbe7ee7ef599cb2597e43bd1fe1f32cb))
+
 ## [0.1.35](https://github.com/laurigates/comfyui-model-gallery/compare/comfyui-model-gallery-v0.1.34...comfyui-model-gallery-v0.1.35) (2026-12-26)
 
 
